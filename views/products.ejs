@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Products</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+<header class="site-header">
+    <a href="/" class="brand">
+        <img src="/Layout/Brand/logo-colored.png" alt="Store logo">
+    </a>
+    <nav>
+        <a href="/">Home</a>
+        <a href="/products">Products</a>
+    </nav>
+</header>
+
+<h1 class="page-title">All Products</h1>
+
+<div class="grid">
+
+<% products.forEach(product => { %>
+
+<div class="card">
+
+<img src="<%= product.image %>" alt="<%= product.name %>">
+
+<h3><%= product.name %></h3>
+
+<p>Rs <%= product.price %></p>
+
+<a href="/products/<%= product.id %>">
+View Details
+</a>
+
+</div>
+
+<% }) %>
+
+</div>
+
+</body>
+</html>

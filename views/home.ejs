@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Home</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+<header class="site-header">
+    <a href="/" class="brand">
+        <img src="/Layout/Brand/logo-colored.png" alt="Store logo">
+    </a>
+    <nav>
+        <a href="/">Home</a>
+        <a href="/products">Products</a>
+    </nav>
+</header>
+
+<div class="hero">
+    <img src="/Image/backgrounds/Group 982.png" class="hero-img" alt="E-commerce banner">
+    <div class="hero-copy">
+        <h1>Welcome to E-Commerce Store</h1>
+        <p>Shop tech, interiors, fashion, and daily essentials.</p>
+    </div>
+</div>
+
+<h2 class="section-title">Featured Products</h2>
+
+<div class="grid">
+
+<% products.forEach(product => { %>
+
+<div class="card">
+
+<img src="<%= product.image %>" alt="<%= product.name %>">
+
+<h3><%= product.name %></h3>
+
+<p>Rs <%= product.price %></p>
+
+<a href="/products/<%= product.id %>">
+View Product
+</a>
+
+</div>
+
+<% }) %>
+
+</div>
+
+</body>
+</html>
